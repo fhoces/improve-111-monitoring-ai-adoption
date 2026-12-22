@@ -1,0 +1,49 @@
+PLOTTED NUMBERS, left panels (ours against the reading of the image; new wording = one marker, old = the line)
+- Figure 2, adopted, new wording: 1 of 1 readable; {'PASS': 1}; ours 17.500, read 17.45
+- Figure 2, adopted, old wording: 50 of 51 readable; {'PASS': 50}; mean gap -0.043, largest 0.075 (1.0 pixels)
+- Figure 2, planned, new wording: 1 of 1 readable; {'PASS': 1}; ours 21.425, read 21.46
+- Figure 2, planned, old wording: 33 of 51 readable; {'PASS': 33}; mean gap -0.044, largest 0.083 (1.1 pixels)
+- Figure 3, 1-49, new wording: 1 of 1 readable; {'PASS': 1}; ours 17.337, read 17.38
+- Figure 3, 1-49, old wording: 41 of 51 readable; {'PASS': 41}; mean gap -0.062, largest 0.110 (1.1 pixels)
+- Figure 3, 100-249, new wording: 1 of 1 readable; {'PASS': 1}; ours 25.500, read 25.48
+- Figure 3, 100-249, old wording: 17 of 51 readable; {'PASS': 17}; mean gap -0.083, largest 0.142 (1.4 pixels)
+- Figure 3, 250+, new wording: 1 of 1 readable; {'PASS': 1}; ours 30.325, read 30.41
+- Figure 3, 250+, old wording: 33 of 51 readable; {'PASS': 33}; mean gap -0.057, largest 0.179 (1.7 pixels)
+- Figure 3, 50-99, new wording: 1 of 1 readable; {'PASS': 1}; ours 19.800, read 19.82
+- Figure 3, 50-99, old wording: 30 of 51 readable; {'PASS': 30}; mean gap -0.069, largest 0.127 (1.2 pixels)
+- Figure 4, 31, new wording: 1 of 1 readable; {'PASS': 1}; ours 12.150, read 11.70
+- Figure 4, 31, old wording: 28 of 51 readable; {'PASS': 28}; mean gap -0.057, largest 0.123 (1.1 pixels)
+- Figure 4, 44, new wording: 1 of 1 readable; {'MISS': 1}; ours 12.375, read 13.05
+- Figure 4, 44, old wording: 36 of 51 readable; {'PASS': 36}; mean gap -0.067, largest 0.108 (0.9 pixels)
+- Figure 4, 52, new wording: 1 of 1 readable; {'PASS': 1}; ours 30.125, read 30.22
+- Figure 4, 52, old wording: 29 of 51 readable; {'PASS': 29}; mean gap -0.065, largest 0.124 (1.1 pixels)
+- Figure 4, 54, new wording: 1 of 1 readable; {'PASS': 1}; ours 33.450, read 33.44
+- Figure 4, 54, old wording: 48 of 51 readable; {'PASS': 48}; mean gap -0.070, largest 0.180 (1.5 pixels)
+- Figure 4, 62, new wording: 1 of 1 readable; {'PASS': 1}; ours 20.425, read 20.47
+- Figure 4, 62, old wording: 20 of 51 readable; {'PASS': 20}; mean gap -0.069, largest 0.126 (1.1 pixels)
+
+PRINTED NUMBERS (ours | the note | equal at the printed rounding | within 4 percent | verdict)
+- Old series, growth in the year to September 2025, percent (abstract; text on Figure 2): 67.532 | 68 | yes | yes | PASS
+- Old series, the same in points (text on Figure 2): 3.900 | 3.9 | yes | yes | PASS
+- Planned use at the beginning of 2025, percent (text on Figure 2: around 9; average ending 202501): 9.100 | 9 | yes | yes | PASS
+- Old series, last point of use (accessible page: about 10): 9.675 | 10 | yes | yes | PASS
+- Old series, last point of planned use (accessible page: about 14): 13.875 | 14 | yes | yes | PASS
+- Old series, rise of use, first to last point (accessible page: about 6): 5.900 | 6 | yes | yes | PASS
+- Old series, rise of planned use, first to last point (accessible page: about 7): 7.475 | 7 | yes | no | PASS
+- Jump between wordings, professional services, percent (text on Figure 4): 46.550 | 47 | yes | yes | PASS
+- Jump between wordings, professional services, points (text on Figure 4): 10.625 | 10.6 | yes | yes | PASS
+- Jump between wordings, manufacturing, percent (text on Figure 4): 158.511 | 159 | yes | yes | PASS
+- Jump between wordings, manufacturing, points (text on Figure 4): 7.450 | 7.5 | yes | yes | PASS
+- Finance, growth in the year to September 2025, percent (text on Figure 4): 126.621 | 127 | yes | yes | PASS
+- Finance, the same in points (text on Figure 4): 9.275 | 9.3 | yes | yes | PASS
+- Median growth of the five industries (text on Figure 4): 75.630 | 76 | yes | yes | PASS
+- Smallest and largest jump in percent: professional services and manufacturing | professional services and manufacturing | PASS
+  jumps, percent: professional services 46.5, finance 81.5, health care 95.5, manufacturing 158.5, retail 107.1; growth, percent: professional services 55.5, finance 126.6, health care 75.6, manufacturing 84.3, retail 70.7
+- Third-party copy of December 2025 against the agency's table, old series, use: 54 of 54 periods equal
+
+Date labels of the old series in Figure 2 if an average is dated by its last period's Ref End: 10/23 01/24 05/24 08/24 11/24 02/25 06/25 09/25 -> 8 of 8 equal to the note's (10/23 01/24 05/24 08/24 11/24 02/25 06/25 09/25)
+  and the last period dated 12/25 is then 202601
+Date labels of the old series in Figure 2 if an average is dated by its last period's Col Start: 10/23 01/24 05/24 08/24 11/24 02/25 06/25 09/25 -> 8 of 8 equal to the note's (10/23 01/24 05/24 08/24 11/24 02/25 06/25 09/25)
+  and the last period dated 12/25 is then 202601
+Date labels of the old series in Figure 2 if an average is dated by its last period's Col End: 11/23 02/24 05/24 08/24 12/24 03/25 06/25 09/25 -> 4 of 8 equal to the note's (10/23 01/24 05/24 08/24 11/24 02/25 06/25 09/25)
+  and the last period dated 12/25 is then 202526

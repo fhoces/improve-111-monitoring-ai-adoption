@@ -1,0 +1,21 @@
+18 December 2026 (builder). btos_ai.py run on the public files, with its two diagnostic switches: ran; gate 91 of 91; 22 checks passed.
+
+22 December 2026 (a second agent).
+- The code of 18 December in a separate copy: all four output files byte-identical. All seven input checksums right. The four Census
+  workbooks downloaded again the same day: identical.
+- test/test_gate_stop.py on the code of 18 December: FAIL (it went on after a failed gate). On the repaired code: PASS. The main output
+  did not change.
+- Execution test: sh run_all.sh in a clean folder with code/, test/, run_all.sh, inputs/SOURCES.tsv and the downloaded inputs: exit 0.
+  Every file of out/ equal to the ones here.
+- fetch_inputs.py: downloads the two third-party copies and gets the recorded checksums. For the Census and Federal Reserve files its
+  download step was not run in its present form: a first version with Python's own downloader was refused (HTTP 403) and the sites were
+  not asked again. The same files had come down with curl, which the script now calls, earlier that day (the later note's figure file
+  was not downloaded again; its checksum is the recorded one).
+- What was added on 22 December (fetch_inputs.py, read_figures.py, check_old_series.py, the stop and its test): see the next entry.
+
+22 December 2026 (preparing this repository).
+- A clean copy in a new folder, with the inputs copied from the working folder: sh run_all.sh, exit 0. It ran btos_ai.py (main, col3 and
+  exclude runs), read_figures.py, check_old_series.py and test/test_gate_stop.py (PASS). All eight files of out/ were byte-identical to
+  those of the working folder.
+- fetch_inputs.py run once into an empty folder: all 11 files came down (Census Bureau, Federal Reserve Board, GitHub) and each was
+  reported "same as recorded". No site refused.

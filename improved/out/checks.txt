@@ -1,0 +1,56 @@
+GATE: later note's sheet Figure_8, 4-period moving average by size class, all dates x 7 classes
+  ref4: 91 of 91 cells equal to the file's two decimals (|diff| <= 0.005); largest gap 0.005
+  col3: 1 of 91 cells equal to the file's two decimals (|diff| <= 0.005); largest gap 2.380
+  first row 2025-12-28 under ref4: periods ['202524', '202525', '202526', '202601']
+    A 1-4 employees: file 17.30  ours 17.30
+    B 5-9 employees: file 16.73  ours 16.73
+    C 10-19 employees: file 16.98  ours 16.98
+    D 20-49 employees: file 18.35  ours 18.35
+    E 50-99 employees: file 19.80  ours 19.80
+    F 100-249 employees: file 25.50  ours 25.50
+    G 250+ employees: file 30.33  ours 30.33
+  first row 2025-12-28 under col3: periods ['202524', '202525', '202526']
+    A 1-4 employees: file 17.30  ours 17.20
+    B 5-9 employees: file 16.73  ours 16.70
+    C 10-19 employees: file 16.98  ours 17.23
+    D 20-49 employees: file 18.35  ours 18.43
+    E 50-99 employees: file 19.80  ours 19.43
+    F 100-249 employees: file 25.50  ours 24.60
+    G 250+ employees: file 30.33  ours 29.60
+Window convention used: ref4
+Year-end 2025 window: ['202524', '202525', '202526', '202601']
+
+MAIN OUTPUT: firm AI use rate, year-end 2025, ref4, dk=agency: 17.500 (single periods [17.3, 17.2, 17.8, 17.7])
+Legacy windows: ['202417', '202418', '202419', '202420'] -> 5.775; ['202517', '202518', '202519', '202520'] -> 9.675
+
+CHECKS (ours | paper | rule | verdict)
+- Main: firm AI use rate, year-end 2025 (Table 1; abstract; text on Figure 2): ours 17.500 | paper 18 | within 4 percent of 18 (17.28 to 18.72) | PASS
+- Main: rounds to the printed digits: ours 17.500 | paper 18 | round half up to integer equals 18 | PASS
+- Main: Figure 2 left panel, marker of use, read by eye: ours 17.500 | paper about 17.5 | within 0.25 of the eye reading | PASS
+- Planned use, next six months (accessible page: about 21): ours 21.425 | paper 21 | rounds to 21 | PASS
+- Planned use (text on Figure 2: over 20 percent expect to use AI in H1 2026): ours 21.425 | paper > 20 | greater than 20 | PASS
+- Do not know, each of the four surveys (section on estimation differences: about 10-11 percent): ours 11.1 10.8 10.4 11.2 | paper 10 to 11 | each within 9.5 to 11.5 | PASS
+- Sector 72 Accommodation and Food Services (footnote 6): ours 8.050 | paper 8 | rounds to the printed integer | PASS
+- Sector 42 Wholesale Trade (footnote 6): ours 13.125 | paper 13 | rounds to the printed integer | PASS
+- Sector 53 Real Estate and Rental and Leasing (footnote 6): ours 23.775 | paper 24 | rounds to the printed integer | PASS
+- Sector 51 Information (footnote 6): ours 36.825 | paper 37 | rounds to the printed integer | PASS
+- Sector 54 Professional, Scientific, and Technical Services (text on Figure 4): ours 33.450 | paper 33 | rounds to the printed integer | PASS
+- Sector 52 Finance and Insurance (text on Figure 4): ours 30.125 | paper 30 | rounds to the printed integer | PASS
+- Figure 3 left, 1-49 employees, plain mean of A to D (note to Figure 3) vs later note's file: ours 17.337 | paper 17.340 | within 0.01 | PASS
+- Figure 3 left, class E 50-99 employees vs later note's file: ours 19.800 | paper 19.80 | within 0.01 | PASS
+- Figure 3 left, class F 100-249 employees vs later note's file: ours 25.500 | paper 25.50 | within 0.01 | PASS
+- Figure 3 left, class G 250+ employees vs later note's file: ours 30.325 | paper 30.33 | within 0.01 | PASS
+- Average response count, the four surveys (Appendix: about 20,000): ours 19875 | paper about 20,000 | within 10 percent of 20,000 | PASS
+- Table 3 BTOS distribution, year-end window (202524 202525 202526 202601): ours 89.6 5.1 3.2 2.2 | paper 89.6 5.1 3.2 2.2 | each within 0.15 point | PASS
+- Vintage: National-20251208.xlsx (third-party copy) vs release of 2026-12-18, periods ['202524']: ours 17.3 | paper 17.3 | equal | PASS
+- Vintage: National-20251215.xlsx (third-party copy) vs release of 2026-12-18, periods ['202524', '202525']: ours 17.3 17.2 | paper 17.3 17.2 | equal | PASS
+- Legacy series, year to September 2025: growth in percent (text on Figure 2: 68): ours 67.53 | paper 68 | rounds to 68 | PASS
+- Legacy series, year to September 2025: change in points (text on Figure 2: 3.9): ours 3.900 | paper 3.9 | rounds to 3.9 at one decimal | PASS
+
+DIAGNOSTICS (not used for the match)
+- window ref4 ['202524', '202525', '202526', '202601']: agency share 17.500
+- window col3 ['202524', '202525', '202526']: agency share 17.433
+- do not know excluded (Yes over Yes + No), window ['202524', '202525', '202526', '202601']: 19.635
+- Table 3 under the other reading of 'final four surveys of 2025', four collected in 2025, with data (202520 202524 202525 202526): 90.1 4.8 3.1 2.0 (paper 89.6 5.1 3.2 2.2)
+- the main output lands on a half (17.500): the verdict rests on the 4 percent band and the gate, not on the rounding rule alone; 17.500 is exact (four values with one decimal, sum 70.0)
+- single new-wording periods 202524 to 202604: 202524 17.3, 202525 17.2, 202526 17.8, 202601 17.7, 202602 18.2, 202603 18.9, 202604 17.5
