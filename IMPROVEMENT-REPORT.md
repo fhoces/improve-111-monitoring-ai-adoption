@@ -5,8 +5,8 @@
 | Study | Monitoring AI Adoption in the U.S. Economy |
 | Authors | Jeffrey S. Allen, 2026 |
 | Version used | FEDS Notes, Board of Governors of the Federal Reserve System, 3 April 2026, https://doi.org/10.17016/2380-7172.4032 (a web page, without page numbers) |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 7 of 7: the main number is computed from the Census Bureau's public files and matches; marked "our code; survey files of December 2026" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 6 of 6: the main number is computed from the Census Bureau's public files and matches; marked "our code; survey files of December 2026" |
 | Date | 18 December 2026 (search, code, checks); 22 December 2026 (second check, more checks, this report) |
 | Done by | Claude Opus 5.5 (search, plan, code and checks) and Claude Opus 5.6 (second check, added checks, report), under the census project's improvement protocol |
 | Cost | 8.77 dollars at API list prices: 6.77 for the search, plan, code and checks of 18 December and 2.00 for the second check and the added checks of 22 December |
@@ -15,7 +15,7 @@
 The note takes its main number from a public Census Bureau survey, but it came with no code and no data, and it does not
 list the four survey periods behind the number. This work adds code that computes it from the Census Bureau's public
 files. It gives 17.5 percent of US firms using AI at year-end 2025, against the note's "about 18 percent" (Table 1 and
-abstract), which moves the study from 3 to 7 of 7.
+abstract), which moves the study from 2 to 6 of 6.
 
 ## 2. What the authors published
 - **The note itself**, with four figures and a text version of the figures. It links to the Census Bureau's survey page.
@@ -88,7 +88,7 @@ test passed.
   employment-weighted basis. The note takes those from other publishers.
 - It does not cover Figure 1, the right panels of Figures 2 to 4, Table 2, or the other columns of Table 3.
 - It does not say whether 18 percent is the right measure of AI use.
-- Score: a 6 of 7 would apply if the agency's published estimates were counted as processed data. The code computes the number from
+- Score: a 5 of 6 would apply if the agency's published estimates were counted as processed data. The code computes the number from
   those published estimates, and not from the firms' answers.
 
 ## 6. Choices the paper does not state
